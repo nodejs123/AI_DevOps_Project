@@ -1,0 +1,8 @@
+review,actual_sentiment
+"Excellent product and fast delivery",Positive
+"Very poor quality and damaged product",Negative
+"Product is okay, nothing special",Neutral
+"Really happy with the purchase",Positive
+"Delivery was late and packaging was bad",Negative
+"Average product for the price",Neutral
+"Excellent quality and value for money",Positive

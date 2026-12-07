@@ -1,0 +1,18 @@
+date_utc,model_version,prompt_version,model_name,temperature,review,result,execution_time_seconds
+2026-12-05T03:36:33.784562+00:00,v1,v1,openai/gpt-oss-20b,0.3,Excellent Product,"**Sentiment:** Positive  
+**Reason:** The review says “Excellent Product,” which shows the customer likes it and is happy with it. This is a clear positive statement.",1.324
+2026-12-05T03:37:03.782758+00:00,v1,v1,openai/gpt-oss-20b,0.3,Product is not good,"**Sentiment: Negative**
+
+**Why:** The review says the product is “not good,” which shows the customer is unhappy with it. This is a clear negative opinion.",0.749
+2026-12-05T04:04:15.556874+00:00,v1,v1,openai/gpt-oss-20b,0.3,I pursachesd a laptop; battery backup is not good,"**Sentiment:** Negative  
+
+**Why:** The reviewer says the battery backup is not good, which shows they are unhappy with the product. This is a clear negative comment.",0.815
+2026-12-07T02:37:24.098537+00:00,v1,v1,openai/gpt-oss-20b,0.3,Laptop performance is excellent,"**Sentiment:** Positive  
+
+**Why:** The review says the laptop’s performance is “excellent,” which shows the customer is happy with it. This is a clear positive statement.",1.403
+2026-12-07T02:39:44.136783+00:00,v1,v1,openai/gpt-oss-20b,0.3,Laptop is not working well,"**Sentiment:** Negative  
+
+**Why:** The reviewer says the laptop is “not working well,” which shows dissatisfaction with the product. This is a clear negative comment.",0.851
+2026-12-07T02:57:22.056043+00:00,v2,v1,openai/gpt-oss-20b,0.3,Mobile is good,"**Sentiment:** Positive  
+
+**Why:** The review says “Mobile is good,” which shows the customer is happy with the mobile. The word “good” is a positive statement.",0.933

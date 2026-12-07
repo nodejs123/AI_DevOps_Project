@@ -1,0 +1,9 @@
+{
+  "model_version": "v1",
+  "provider": "Groq",
+  "model_name": "openai/gpt-oss-20b",
+  "temperature": 0.3,
+  "max_tokens": 500
+}
+
+ 
